@@ -1,0 +1,7 @@
+*.bak
+*.orig.conf
+.compiled.cache.glsl
+.ssh/
+*.key
+*.pem
+.env
